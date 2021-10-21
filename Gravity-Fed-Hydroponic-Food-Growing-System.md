@@ -8,11 +8,25 @@ The basic design and inspiration come directly from these Mike Adams videos:
 
 # Parts We Bought
 
-This parts list will evolve as our project does:
+This parts list will evolve as our project does. 
 
-* [Rubbermaid Brute Container](https://www.foodrising.org/How-to-Make-Your-Own-Food-Rising-Mini-Farm-Grow-Box-Part-1.html)
+> For Amazon, when growing an item, if there is a coupon checkbox below the price and you are being multiples of the item, place multiple orders for a single item. For me, this meant I got $10 off *per* grow light for $40 off instead of only $10 off a single order of four grow lights.
+
+* Container to grow the food in: [Rubbermaid Brute Container](https://www.foodrising.org/How-to-Make-Your-Own-Food-Rising-Mini-Farm-Grow-Box-Part-1.html)
 * [Shelves](https://www.homedepot.com/p/HDX-Black-5-Tier-Steel-Wire-Shelving-Unit-36-in-W-x-72-in-H-x-16-in-D-21656PS-1/203846576)
 * Peat Moss
 * Organic Water soluble plant food
-*
+* [Grow Lights](https://amzn.to/3jpabxz)
+* [TDS Meter](https://amzn.to/3B6FWRX)
+* [Net Pots](https://amzn.to/3aVy5Mr)
+* [Float Valves (with tubing)](https://amzn.to/3jnacSQ) (one per Food Container)
+
+# Tools Needed
+
+(incomplete)
+
+# Build Instructions
+
+(incomplete, but see Video 2 from Mike Adams above)
+
 
