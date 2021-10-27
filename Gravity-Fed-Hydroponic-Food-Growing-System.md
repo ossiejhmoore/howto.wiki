@@ -22,6 +22,12 @@ This list will evolve as our project does.
 * 3" Net Pots ([Amazon](https://amzn.to/3aVy5Mr))
 * Float Valves and tubing (per container) ([Amazon](https://amzn.to/3jnacSQ))
 * Plastic wrap (to cover top while germinating seeds)
+* Power Strip (suggest 6 outlet but 4 outlet would do)
+* Timer - I used an old WeMo Insight 800 that I had in a drawer.
+
+  > Most any timer or smart plug will do so long as it allows you to set the start and end time. The only other consideration is to follow the switch maximum wattage for the timer. Most are rated for ten amps (10A) or fifteen amps (15A). In the United States, our power varies between 110 and 120 volts. A plug rated at 10A will handle 1200 watts. A plug rated at 15A will handle 1800 watts. Using the grow lights I bought this means that, 
+
+  > _**Emporia Smart Plug**_ - I prefer these and when/if I buy more smart plugs, I will buy these. I also bought their _**Gen 2 Vue Energy Monitor**_ several months ago to monitor energy usage of my whole home. Their plugs are very affordable, monitor energy usage, allow you to create multiple schedules and allow you to control them from your phone. Also, they have excellent support should you have an issue. (Not likely on simple smart plugs, but was invaluable for installation and setup of the whole home monitoring system.) ([Amazon](https://amzn.to/3mgna6I))
 > (incomplete)
 
 # Tools Needed
@@ -34,5 +40,4 @@ This list will evolve as our project does.
 # Build Instructions
 
 (incomplete, but see Video 2 from Mike Adams above)
-
 
